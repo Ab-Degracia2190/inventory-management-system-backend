@@ -1,5 +1,7 @@
 import Employees from './employees';
-import FaceProfile from './face-profile';
+import Users from './users';
+import Passkeys from './passkeys';
+import Queues from './queues';
 
-export { Employees, FaceProfile };
-export default { Employees, FaceProfile };
+export { Employees, Users, Passkeys, Queues };
+export default { Employees, Users, Passkeys, Queues };
